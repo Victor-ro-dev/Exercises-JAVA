@@ -72,6 +72,7 @@ public class AlunoCadastro {
                 String busca = sc.nextLine();
                 boolean encontrado = false;
                 for (int i = 0; i < qtd; i++) {
+
                     if (alunos[i].nome.equalsIgnoreCase(busca)) {
                         alunos[i].printar();
                         encontrado = true;

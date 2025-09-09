@@ -18,7 +18,7 @@ public class Pares_impares {
             }
 
             System.out.println("Quantidade de números pares: " + pares);
-            System.out.println("Quantidade de números ímpares: " + impares);
+            System.out.println("Quantidade de números ímpares: " + impares);x
         }
     }
 }
